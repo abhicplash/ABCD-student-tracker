@@ -1,0 +1,199 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Dashboard Header */
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.dashboard-heading h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  color: var(--text-primary);
+}
+
+.dashboard-heading p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+/* Add Student Button */
+
+.add-student-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 18px;
+  background: var(--accent);
+  color: #ffffff;
+
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  transition: var(--transition);
+}
+
+.add-student-btn:hover {
+  background: var(--accent-hover);
+}
+
+/* Statistics Grid */
+
+.dashboard-stats {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+/* Analytics Grid */
+
+.dashboard-analytics {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 2fr) minmax(0, 1fr);
+
+  gap: 20px;
+}
+
+/* Reusable Panel */
+
+.dashboard-panel {
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius-lg);
+  padding: 22px;
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* Panel Header */
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.panel-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.panel-header span {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.view-all-link {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.view-all-link:hover {
+  text-decoration: underline;
+}
+
+/* Temporary Placeholders */
+
+.dashboard-placeholder,
+.chart-placeholder,
+.table-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--text-muted);
+  font-size: 13px;
+
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+
+  padding: 20px;
+}
+
+.dashboard-placeholder {
+  min-height: 140px;
+}
+
+.chart-placeholder {
+  min-height: 280px;
+  background: var(--background);
+}
+
+.table-placeholder {
+  min-height: 250px;
+  background: var(--background);
+}
+
+/* Tablet Layout */
+
+@media (max-width: 1200px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Smaller Screens */
+
+@media (max-width: 1024px) {
+  .dashboard-analytics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+  .dashboard {
+    gap: 16px;
+  }
+
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dashboard-heading h1 {
+    font-size: 22px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .dashboard-panel {
+    padding: 16px;
+  }
+
+  .dashboard-analytics {
+    gap: 16px;
+  }
+
+  .add-student-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,19 @@
+.attendance-chart {
+  width: 100%;
+  min-width: 0;
+  min-height: 300px;
+}
+
+.attendance-chart .recharts-wrapper {
+  font-family: var(--font-inter), Arial, sans-serif;
+}
+
+.attendance-chart .recharts-legend-wrapper {
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .attendance-chart {
+    font-size: 11px;
+  }
+}

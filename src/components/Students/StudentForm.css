@@ -1,0 +1,249 @@
+/* Student Form */
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Form Section */
+
+.form-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Section Header */
+
+.form-section-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+
+  border-bottom: 1px solid var(--border);
+}
+
+.form-section-header h2 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.form-section-header p {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* Section Icons */
+
+.form-section-icon {
+  width: 46px;
+  height: 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.form-section-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.form-section-icon.purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+/* Form Grid */
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Form Group */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.form-group label span {
+  color: var(--danger);
+}
+
+/* Form Inputs */
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  min-width: 0;
+  min-height: 45px;
+
+  padding: 12px 14px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+
+  color: var(--text-primary);
+  font-size: 13px;
+
+  outline: none;
+  transition: var(--transition);
+}
+
+.form-group input::placeholder {
+  color: var(--text-muted);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.form-group select {
+  cursor: pointer;
+}
+
+.form-group select:disabled {
+  background: var(--background);
+  cursor: not-allowed;
+  color: var(--text-muted);
+}
+
+/* Form Actions */
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+/* Common Buttons */
+
+.form-cancel-btn,
+.form-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 22px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  border-radius: var(--radius-md);
+  transition: var(--transition);
+}
+
+/* Cancel Button */
+
+.form-cancel-btn {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+
+.form-cancel-btn:hover {
+  background: var(--background);
+}
+
+/* Submit Button */
+
+.form-submit-btn {
+  background: var(--accent);
+  color: #ffffff;
+  border: 1px solid var(--accent);
+}
+
+.form-submit-btn:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+/* Validation Error Styles */
+
+.form-group input.input-error,
+.form-group select.input-error {
+  border-color: var(--danger);
+  background: #fffafa;
+}
+
+.form-group input.input-error:focus,
+.form-group select.input-error:focus {
+  border-color: var(--danger);
+  box-shadow: 0 0 0 3px var(--danger-light);
+}
+
+/* Inline Error Message */
+
+.form-error-message {
+  color: var(--danger);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Error Summary */
+
+.form-error-summary {
+  padding: 14px 18px;
+
+  background: var(--danger-light);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+
+  font-size: 13px;
+  color: var(--danger);
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .form-section {
+    padding: 18px;
+  }
+
+  .student-form {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-cancel-btn,
+  .form-submit-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,138 @@
+.stat-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  padding: 22px;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+/* Hover Effect */
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Card Header */
+
+.stat-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.stat-card-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* Card Icon */
+
+.stat-card-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+/* Icon Colors */
+
+.stat-card-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.stat-card-icon.purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.stat-card-icon.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.stat-card-icon.orange {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* Statistics Value */
+
+.stat-card-value {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+/* Card Footer */
+
+.stat-card-footer {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Trend */
+
+.stat-trend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.stat-trend.positive {
+  color: var(--success);
+}
+
+.stat-trend.negative {
+  color: var(--danger);
+}
+
+.stat-description {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .stat-card {
+    padding: 18px;
+    gap: 12px;
+  }
+
+  .stat-card-value {
+    font-size: 28px;
+  }
+
+  .stat-card-icon {
+    width: 40px;
+    height: 40px;
+  }
+}
+.stat-card-icon.red {
+  background: var(--danger-light);
+  color: var(--danger);
+}

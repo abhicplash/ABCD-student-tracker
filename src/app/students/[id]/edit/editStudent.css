@@ -1,0 +1,216 @@
+.edit-student-page {
+  width: 100%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Back Navigation */
+
+.edit-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  width: fit-content;
+
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+
+  transition: var(--transition);
+}
+
+.edit-back-link:hover {
+  color: var(--accent);
+}
+
+/* Page Header */
+
+.edit-student-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.edit-student-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+
+.edit-student-header p {
+  margin-top: 6px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+/* Student ID */
+
+.edit-student-id {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+
+  padding: 10px 16px;
+
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Student Overview */
+
+.edit-student-overview {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 24px;
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+}
+
+/* Student Avatar */
+
+.edit-student-avatar {
+  width: 64px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  font-size: 22px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.edit-student-avatar.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.edit-student-avatar.purple {
+  background: #ede9fe;
+  color: #7c3aed;
+}
+
+.edit-student-avatar.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.edit-student-avatar.orange {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+/* Student Information */
+
+.edit-student-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.edit-student-info h2 {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.edit-student-info p {
+  margin-top: 6px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+/* Student Status */
+
+.edit-student-status {
+  padding: 6px 14px;
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.edit-student-status.active {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.edit-student-status.inactive {
+  background: var(--background);
+  color: var(--text-secondary);
+}
+
+/* Student Not Found */
+
+.edit-student-not-found {
+  min-height: 400px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.edit-student-not-found h2 {
+  color: var(--text-primary);
+}
+
+.student-back-btn {
+  background: var(--accent);
+  color: #ffffff;
+
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .edit-student-page {
+    gap: 16px;
+  }
+
+  .edit-student-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .edit-student-header h1 {
+    font-size: 22px;
+  }
+
+  .edit-student-overview {
+    padding: 16px;
+    flex-wrap: wrap;
+  }
+
+  .edit-student-avatar {
+    width: 48px;
+    height: 48px;
+    font-size: 18px;
+  }
+
+  .edit-student-info h2 {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,53 @@
+.add-student-page {
+  width: 100%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Back Link */
+
+.back-to-students {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  width: fit-content;
+
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+
+  transition: var(--transition);
+}
+
+.back-to-students:hover {
+  color: var(--accent);
+}
+
+/* Page Heading */
+
+.add-student-heading h1 {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+  color: var(--text-primary);
+}
+
+.add-student-heading p {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 600px) {
+  .add-student-page {
+    gap: 18px;
+  }
+
+  .add-student-heading h1 {
+    font-size: 22px;
+  }
+}
